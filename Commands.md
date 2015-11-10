@@ -25,3 +25,4 @@ Name   | Usage       | Description
 `show`   | `help`|`status` | Help shows all the commands, and status shows the bot's health and hunger ratings.
 `stop`   |             | Stop walking, following, timing, attacking, and rampaging.
 `time`   | \<time...\>   | Times are interpreted like this: `time 5u`, where `u` could be `s` for seconds, `m` for minutes, `h` for hours, or anything else for milliseconds. Don't expect the bot to stay online for hours, though...
+`equip`  |               | Equip armour and a weapon from the inventory, choosing the best item for each slot.
