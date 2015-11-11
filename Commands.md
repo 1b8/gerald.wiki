@@ -20,7 +20,7 @@ Public
 
 Name   | Usage       | Description
 ------ | ----------- | -----------
-`follow` | \<player\>    | Follow a player around
+`follow` | \<player\> [`in` your face] | Follow a player around; if you specify an extra argument (`in`) after the player's name, the bot will be '`in` your face'. Not being in your face is quite imperfect as of yet, so it is recommended you specify that the bot should be in the player's face.
 `go`     | `to` \<player\> | Walk to a player
 `show`   | `help`|`status` | Help shows all the commands, and status shows the bot's health and hunger ratings.
 `stop`   |             | Stop walking, following, timing, attacking, and rampaging.
